@@ -1,0 +1,7 @@
+aiogram>=3.4,<4
+ccxt>=4.4
+google-genai>=1.0
+numpy==1.26.4
+pandas==2.1.4
+pandas-ta==0.3.14b0
+python-dotenv>=1.0
